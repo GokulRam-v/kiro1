@@ -1,0 +1,2 @@
+[REPORT #1] | 2026-06-09 12:59 | Student: gokul | Scope: 90 | Tools: 3 | Finding: 1 | Impact: 2
+[REPORT #2] | 2026-06-09 13:04 | Student: gokul | Scope: 90 | Tools: 3 | Finding: 2 | Impact: 4
